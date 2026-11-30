@@ -1,0 +1,742 @@
+/* ========================================
+   1. SHARED RESPONSIVE STYLING
+======================================== */
+
+html {
+    -webkit-text-size-adjust: 100%;
+}
+
+img {
+    max-width: 100%;
+}
+
+button,
+input,
+a {
+    -webkit-tap-highlight-color: transparent;
+}
+
+
+/* ========================================
+   2. INVITATION — MOBILE
+======================================== */
+
+@media (max-width: 600px) {
+
+    .invitation:not(.entered) {
+        width: 100%;
+        padding: 24px 16px;
+    }
+
+    .invitation-opening h1 {
+        font-size: clamp(26px, 7vw, 36px);
+        line-height: 1.2;
+    }
+
+    .invitation-opening .subtitle {
+        font-size: 10px;
+        letter-spacing: 3px;
+    }
+
+    .invitation-opening .description {
+        font-size: 15px;
+        line-height: 1.6;
+    }
+
+    .envelope {
+        width: min(250px, 100%);
+        height: auto;
+        aspect-ratio: 250 / 165;
+        margin: 130px auto 28px;
+    }
+
+    .letter {
+        padding: 12px;
+    }
+
+    .letter p {
+        font-size: 15px;
+    }
+
+    .letter small {
+        font-size: 12px;
+    }
+
+    #openButton,
+    #enterGarden {
+        min-height: 44px;
+        max-width: 100%;
+        font-size: 15px;
+    }
+
+}
+
+
+/* ========================================
+   3. TREASURE MAP — MOBILE
+======================================== */
+
+@media (max-width: 600px) {
+
+    .reveal h2 {
+        font-size: clamp(24px, 7vw, 32px);
+    }
+
+    .map {
+        width: 100%;
+        max-width: 340px;
+        margin: 18px auto;
+    }
+
+    .map-heading {
+        font-size: 9px;
+        letter-spacing: 1.5px;
+        gap: 6px;
+    }
+
+    .map-label {
+        max-width: 38%;
+    }
+
+    .map-label strong {
+        font-size: 11px;
+    }
+
+    .map-label small {
+        font-size: 10px;
+        line-height: 1.4;
+    }
+
+    .map-footer {
+        font-size: 14px;
+    }
+
+}
+
+
+/* ========================================
+   4. EXTRA SMALL PHONES
+======================================== */
+
+@media (max-width: 360px) {
+
+    .invitation:not(.entered) {
+        padding: 20px 12px;
+    }
+
+    .envelope {
+        width: 230px;
+    }
+
+    .map-label strong {
+        font-size: 10px;
+    }
+
+    .map-label small {
+        font-size: 9px;
+    }
+
+    .garden-label {
+        left: 62%;
+    }
+
+}
+
+
+/* ========================================
+   5. SHORT AND LANDSCAPE SCREENS
+======================================== */
+
+@media (max-height: 600px) {
+
+    .invitation:not(.entered) {
+        padding-top: 20px;
+        padding-bottom: 24px;
+    }
+
+    .invitation-opening h1 {
+        margin-top: 12px;
+    }
+
+    .envelope {
+        margin-bottom: 20px;
+    }
+
+}
+
+
+/* ========================================
+   6. TOUCHSCREEN INTERACTIONS
+======================================== */
+
+@media (hover: none) and (pointer: coarse) {
+
+    .invitation button:hover {
+        transform: none;
+    }
+
+    .envelope:hover {
+        transform: none;
+    }
+
+}
+
+/* ========================================
+   7. FLOWER MEADOW — PORTRAIT DEVICES
+======================================== */
+
+@media (max-width: 1024px) and (orientation: portrait) {
+
+    .landscape {
+        min-height: 100svh;
+        background-position: center;
+        background-size: cover;
+    }
+
+    .invitation.entered .garden-heading {
+        width: 100%;
+        padding: 65px 16px 0;
+    }
+
+    .garden-heading h2 {
+        font-size: clamp(26px, 4vw, 36px);
+    }
+
+    .garden-heading .subtitle {
+        font-size: 10px;
+        letter-spacing: 3px;
+    }
+
+    .garden-heading p {
+        font-size: 15px;
+    }
+
+
+    /* PATH NAVIGATION */
+
+    .garden-footer {
+        bottom: 2%;
+        width: 94%;
+        max-width: 94%;
+    }
+
+    .garden-footer p {
+        font-size: 13px;
+        margin-bottom: 10px;
+    }
+
+    .follow-path {
+        min-height: 44px;
+        padding: 12px 22px;
+        font-size: 14px;
+    }
+
+}
+
+/* ========================================
+   8. MEADOW — TOUCHSCREEN INTERFACE
+======================================== */
+
+@media (max-width: 1024px) and (pointer: coarse) {
+
+    .flower-journal {
+        top: 12px;
+        right: 12px;
+    }
+
+    #journalToggle {
+        min-height: 44px;
+        font-size: 12px;
+        padding: 10px 16px;
+    }
+
+    .journal-panel {
+        width: min(340px, calc(100vw - 24px));
+        max-height: 75svh;
+        overflow-y: auto;
+        overscroll-behavior: contain;
+    }
+
+    .journal-grid {
+        gap: 12px;
+    }
+
+    .garden-flower {
+        min-width: 44px;
+        min-height: 44px;
+    }
+
+    .note-card {
+        width: min(420px, calc(100vw - 32px));
+        max-height: 80svh;
+        padding: 45px 24px 28px;
+        overflow-y: auto;
+    }
+
+    #noteMessage {
+        font-size: 16px;
+        line-height: 1.8;
+    }
+
+    .close-note {
+        width: 44px;
+        height: 44px;
+        font-size: 24px;
+        padding: 0;
+    }
+
+}
+/* ========================================
+   10. JOURNAL — PHONE LAYOUT
+======================================== */
+
+@media (max-width: 600px) {
+
+    .flower-journal:has(.journal-panel:not([hidden])) {
+        left: 12px;
+        right: 12px;
+        text-align: center;
+    }
+
+    .journal-panel {
+        width: 100%;
+        max-width: 360px;
+        max-height: 78svh;
+        margin: 10px auto 0;
+        padding: 18px 14px;
+        overflow-y: auto;
+        overscroll-behavior: contain;
+    }
+
+    .journal-grid {
+        gap: 8px;
+    }
+
+    #journalToggle {
+        min-height: 44px;
+    }
+
+    #journalMessage {
+        font-size: 12px;
+        line-height: 1.5;
+    }
+
+}
+
+/* ========================================
+   11. PANORAMIC MEADOW
+======================================== */
+
+.meadow-viewport,
+.meadow-world {
+    position: absolute;
+    inset: 0;
+}
+
+/* PORTRAIT DEVICES */
+
+@media (max-width: 1024px) and (orientation: portrait) {
+
+    .landscape {
+        height: 100svh;
+        min-height: 100svh;
+        background-image: none;
+        overflow: hidden;
+    }
+
+    .meadow-viewport {
+        overflow-x: auto;
+        overflow-y: hidden;
+        overscroll-behavior-x: contain;
+        scrollbar-width: none;
+        touch-action: pan-x;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    .meadow-viewport::-webkit-scrollbar {
+        display: none;
+    }
+
+    .meadow-world {
+        position: relative;
+        inset: auto;
+
+        width: max(100%, 160svh);
+        height: 100%;
+
+        background-image: url("../assets/garden-background.png");
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+    }
+
+    .garden-heading {
+        z-index: 20;
+        pointer-events: none;
+    }
+
+    .flower-journal {
+        z-index: 30;
+    }
+
+    .garden-footer {
+        z-index: 20;
+    }
+
+}
+
+/* ========================================
+   12. PANORAMIC FLOWER COMPOSITION
+======================================== */
+
+@media (max-width: 1024px) and (orientation: portrait) {
+
+    .meadow-world .garden-flower {
+        top: auto;
+        right: auto;
+        min-width: 44px;
+        min-height: 44px;
+    }
+
+    /* LEFT MEADOW */
+
+    .meadow-world .garden-flower.bougainvillea {
+        left: 3%;
+        bottom: 40%;
+        width: 10%;
+    }
+
+    .meadow-world .garden-flower.balloon-flower {
+        left: 18%;
+        bottom: 32%;
+        width: 8%;
+    }
+
+    .meadow-world .garden-flower.protea {
+        left: 4%;
+        bottom: 15%;
+        width: 13%;
+    }
+
+    .meadow-world .garden-flower.spider-lily {
+        left: 23%;
+        bottom: 20%;
+        width: 9%;
+    }
+
+    /* CENTRAL MEADOW */
+
+    .meadow-world .garden-flower.jasmine {
+        left: 43%;
+        bottom: 40%;
+        width: 7%;
+    }
+
+    .meadow-world .garden-flower.hibiscus {
+        left: 35%;
+        bottom: 26%;
+        width: 14%;
+    }
+
+    .meadow-world .garden-flower.carnation {
+        left: 30%;
+        bottom: 8%;
+        width: 9%;
+    }
+
+    .meadow-world .garden-flower.orchid {
+        left: 64%;
+        bottom: 35%;
+        width: 9%;
+    }
+
+    /* RIGHT MEADOW */
+
+    .meadow-world .garden-flower.calla-lily {
+        left: 75%;
+        bottom: 43%;
+        width: 9%;
+    }
+
+    .meadow-world .garden-flower.sunflower {
+        left: 86%;
+        bottom: 30%;
+        width: 11%;
+    }
+
+    .meadow-world .garden-flower.tiger-lily {
+        left: 70%;
+        bottom: 16%;
+        width: 10%;
+    }
+
+    .meadow-world .garden-flower.venus-flytrap {
+        left: 88%;
+        bottom: 6%;
+        width: 9%;
+    }
+
+}
+
+/* ========================================
+   13. SECRET GARDEN — SCENE WRAPPER
+======================================== */
+
+.secret-garden-viewport {
+    position: relative;
+    width: 100%;
+}
+
+
+/* ========================================
+   14. SECRET GARDEN — PORTRAIT DEVICES
+======================================== */
+
+@media (max-width: 1024px) and (orientation: portrait) {
+
+    .secret-garden {
+        position: relative;
+        width: 100%;
+        height: 100svh;
+        min-height: 100svh;
+        padding: 0;
+        overflow: hidden;
+    }
+
+    .secret-garden-viewport {
+        position: absolute;
+        inset: 0;
+        height: 100%;
+
+        overflow-x: auto;
+        overflow-y: hidden;
+
+        scrollbar-width: none;
+        overscroll-behavior-x: contain;
+        touch-action: pan-x;
+    }
+
+    .secret-garden-viewport::-webkit-scrollbar {
+        display: none;
+    }
+
+    .secret-garden .garden-world {
+        position: relative;
+
+        width: max(100%, calc(100svh * 1648 / 928));
+        max-width: none;
+        height: 100%;
+
+        aspect-ratio: 1648 / 928;
+        margin: 0;
+        flex-shrink: 0;
+
+        background-size: 100% 100%;
+        background-position: center;
+        background-repeat: no-repeat;
+    }
+
+    .secret-garden .garden-intro {
+        position: absolute;
+        top: 0;
+        left: 0;
+        transform: none;
+
+        width: 100%;
+        max-width: none;
+        margin: 0;
+        padding: 22px 18px 35px;
+
+        z-index: 20;
+        pointer-events: none;
+
+        background: linear-gradient(
+            to bottom,
+            rgba(24, 45, 39, 0.95),
+            rgba(24, 45, 39, 0.65),
+            transparent
+        );
+    }
+
+    .garden-intro h1 {
+        font-size: clamp(24px, 5vw, 32px);
+        line-height: 1.2;
+    }
+
+    .garden-intro .subtitle {
+        font-size: 10px;
+        letter-spacing: 3px;
+    }
+
+    .garden-intro .intro-text {
+        font-size: 13px;
+        line-height: 1.5;
+        margin: 12px auto;
+    }
+
+    .secret-garden .garden-navigation {
+        position: absolute;
+        bottom: 12px;
+        left: 0;
+        right: 0;
+        padding: 0;
+        text-align: center;
+        z-index: 6;
+    }
+
+    .secret-garden .back-link {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 44px;
+        font-size: 12px;
+    }
+
+}
+
+/* ========================================
+   15. SECRET GARDEN — MOBILE INTERFACE
+======================================== */
+
+@media (max-width: 1024px) and (orientation: portrait) {
+
+    .secret-garden .keeper-dialogue {
+        position: absolute;
+        left: 12px;
+        right: 12px;
+        bottom: 12px;
+
+        transform: none;
+        width: auto;
+        max-width: 480px;
+        max-height: 60svh;
+        margin: 0 auto;
+        padding: 20px;
+
+        overflow-y: auto;
+        overscroll-behavior: contain;
+
+        z-index: 40;
+    }
+
+    #dialogueText {
+        font-size: 16px;
+        line-height: 1.6;
+    }
+
+    #nextDialogue,
+    #dialogueChoices button,
+    #submitAnswer,
+    #restartGame,
+    #leaveGame {
+        min-height: 44px;
+        font-size: 14px;
+    }
+
+    #quizAnswer {
+        font-size: 16px;
+        min-height: 44px;
+    }
+
+    #ticTacToeBoard {
+        width: 100%;
+        max-width: 210px;
+        margin: 0 auto;
+    }
+
+    .game-cell {
+        min-height: 44px;
+        font-size: 26px;
+    }
+
+    .secret-garden:has(.keeper-dialogue.visible)
+    .garden-navigation {
+        visibility: hidden;
+    }
+
+}
+/* ========================================
+   16. SECRET GARDEN — FINAL MOBILE POLISH
+======================================== */
+
+@media (max-width: 1024px) and (orientation: portrait) {
+
+    .keeper-dialogue {
+        max-height: 65svh;
+        padding: 16px;
+        overflow-y: auto;
+        overscroll-behavior: contain;
+        touch-action: pan-y;
+    }
+
+    .keeper-name {
+        margin-bottom: 8px;
+        padding-bottom: 8px;
+    }
+
+    #dialogueText {
+        font-size: 15px;
+        line-height: 1.5;
+        margin: 8px 0 12px;
+    }
+
+    /* Compact game interface */
+
+    .keeper-dialogue:has(#gameArea.visible) {
+        padding: 12px 16px;
+        max-height: 72svh;
+    }
+
+    #ticTacToeBoard {
+        max-width: 180px;
+        padding: 8px;
+        gap: 4px;
+    }
+
+    #gameArea {
+        gap: 6px;
+    }
+
+    #gameStatus {
+        margin: 0;
+    }
+
+    #restartGame,
+    #leaveGame {
+        padding: 8px 14px;
+        min-height: 44px;
+        font-size: 13px;
+    }
+
+}
+
+/* ========================================
+   BABIS — MOBILE GAME MODE
+======================================== */
+
+@media (max-width: 1024px) and (orientation: portrait) {
+
+    .secret-garden:has(#gameArea.visible) .babis {
+        position: fixed;
+        left: auto;
+        right: 6%;
+        bottom: 53svh;
+        width: 125px;
+        z-index: 25;
+    }
+
+    .secret-garden:has(#gameArea.visible) .babis img {
+        width: 100%;
+        margin-left: 0;
+    }
+
+    .keeper-dialogue:has(#gameArea.visible) {
+        max-height: 53svh;
+        overflow-y: auto;
+    }
+
+    #ticTacToeBoard {
+        max-width: 165px;
+    }
+
+}
