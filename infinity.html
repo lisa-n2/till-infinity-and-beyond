@@ -1,72 +1,91 @@
-
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
     <title>Beyond Infinity ♡</title>
-   
+
+    <link rel="icon" type="image/png" href="assets/favicon.png">
     <link rel="stylesheet" href="css/infinity.css">
 </head>
 
 <body>
-    <main class="infinity-page">
 
-        <header class="infinity-intro">
-            <p class="subtitle">THE FINAL CHAPTER</p>
-            <h1>Beyond Infinity ♡</h1>
-            <p class="intro-text">
-                Every adventure has a beginning.
-                But some stories never really end.
-            </p>
-        </header>
+   <main class="infinity-world">
 
-        <section class="infinity-world"
-                 aria-label="Beyond Infinity">
+    <canvas id="nightSky" aria-hidden="true"></canvas>
 
-            <div class="infinity-placeholder">
-                <span class="infinity-symbol">∞</span>
+    <section class="flower-intro" id="flowerIntro">
 
-                <p>
-                    To infinity and beyond,
-                    my favourite explorer.
-                </p>
-            </div>
+        <p class="chapter-label">Beyond Infinity</p>
 
-        </section>
+        <button class="final-flower" id="finalFlower"
+                aria-label="Discover the final hibiscus">
 
-        <section class="final-message">
-            <h2>And so, our adventure continues...</h2>
+            <img src="assets/flowers/hibiscus-infinity.png"
+                 alt="A crimson hibiscus flower">
 
-            <p>
-                We've wandered through flowers,
-                followed winding paths,
-                and discovered a little magic
-                along the way.
-            </p>
+        </button>
 
-            <p>
-                But the best part of this adventure
-                isn't where we've been.
-                It's all the places we have yet to go.
-            </p>
+        <div class="flower-message">
+            <p>One last flower, just for you.</p>
+            <p>Touch to discover </p>
+        </div>
 
-            <span class="signature">With love, always ♡</span>
-        </section>
+    </section>
+    <section class="kiss-moment" id="kissMoment"
+         aria-live="polite">
 
-        <footer class="infinity-navigation">
-            <a href="secret-garden.html" class="back-link">
-                ← Return to the Secret Garden
-            </a>
+    <p id="kissMessage">
+        You know what that means...
+    </p>
 
-            <a href="index.html" class="restart-link">
-                Begin again ♡
-            </a>
-        </footer>
+    <button id="kissButton" disabled>
+        A kiss ♡
+    </button>
 
+   </section>
+
+   <section class="infinity-message" id="infinityMessage">
+
+    <p class="infinity-heading">
+        Till infinity and beyond ♡
+    </p>
+
+    <p>
+        I'm glad you made it this far in your
+        little adventure, my love.
+    </p>
+
+    <p>
+        This will always be our little universe,
+        and there are an infinite number of ways
+        in which it can grow.
+    </p>
+
+    <p class="infinity-meaning">
+        And that's what beyond infinity means to me.
+    </p>
+
+    <p>
+        Feel free to stay here, play with your
+        constellations, watch the shooting stars
+        and collect as many kisses as you wish.
+    </p>
+
+    <p class="infinity-ps">
+        P.S. Tap the middle of infinity
+        to see your stars again. 
+    </p>
+
+</section>
+<a href="index.html" class="return-home">
+    ↶ Back to where it all began
+</a>
     </main>
-</body>
 
+    <script src="js/infinity.js" defer></script>
+
+</body>
 </html>

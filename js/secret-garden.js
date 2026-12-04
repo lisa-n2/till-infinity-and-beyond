@@ -69,8 +69,11 @@ gate.addEventListener("click", function () {
 
     if (gateUnlocked) {
 
-        window.location.href = "infinity.html";
+         document.body.classList.add("leaving");
 
+setTimeout(() => {
+    window.location.href = "infinity.html";
+}, 1500);
         return;
     }
 
@@ -748,7 +751,15 @@ if (gateUnlocked) {
 
 }
 
+function resetGardenProgress() {
 
+    localStorage.removeItem("keeperDiscovered");
+
+    localStorage.removeItem("gardenGateUnlocked");
+
+    window.location.reload();
+
+}
 
 
 // ========================================
